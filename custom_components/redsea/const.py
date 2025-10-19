@@ -189,6 +189,7 @@ WAVE_DIRECTIONS=[
      {"id":"fw",
       "en": "Forward",
       "fr": "Marche Avant"
+      "pl": ""
       },
      {"id":"rw",
       "en": "Reward",
